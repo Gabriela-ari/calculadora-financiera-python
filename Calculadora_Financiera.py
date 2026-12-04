@@ -1,12 +1,12 @@
 #---------------------------------------------------------------------------------------
-# Name:        module1
-# Purpose:
+# Name:        Calculadora financiera
+# Purpose:     Calcula interés simple, interés compuesto y valor presente
+#              desde un menú en la consola.
 #
-# Author:      HOME
+# Author:      Gabriela-ari
 #
 # Created:     02/12/2026
 # Copyright:   (c) HOME 2026
-# Licence:     <your licence>
 #---------------------------------------------------------------------------------------
 
 
